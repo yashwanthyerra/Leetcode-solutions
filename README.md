@@ -680,4 +680,5 @@ my Leetcode solutions in python
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0175-combine-two-tables](https://github.com/yashwanthyerra/Leetcode-solutions/tree/master/0175-combine-two-tables) |
+| [0577-employee-bonus](https://github.com/yashwanthyerra/Leetcode-solutions/tree/main/0577-employee-bonus/) | Easy |
 <!---LeetCode Topics End-->
