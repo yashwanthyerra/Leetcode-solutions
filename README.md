@@ -686,6 +686,7 @@ my Leetcode solutions in python
 | ------- | ------- |
 | [0175-combine-two-tables](https://github.com/yashwanthyerra/Leetcode-solutions/tree/master/0175-combine-two-tables) |
 | [0176-second-highest-salary](https://github.com/yashwanthyerra/Leetcode-solutions/tree/main/0176-second-highest-salary/) | Medium |
+| [0177-nth-highest-salary](https://github.com/yashwanthyerra/Leetcode-solutions/tree/main/0177-nth-highest-salary/) | Medium |
 | [0183-customers-who-never-order](https://github.com/yashwanthyerra/Leetcode-solutions/tree/main/0183-customers-who-never-order/) | Easy |
 | [0577-employee-bonus](https://github.com/yashwanthyerra/Leetcode-solutions/tree/main/0577-employee-bonus/) | Easy |
 | [0584-find-customer-referee](https://github.com/yashwanthyerra/Leetcode-solutions/tree/main/0584-find-customer-referee/) | Easy |
