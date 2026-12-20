@@ -692,6 +692,7 @@ my Leetcode solutions in python
 | [0595-big-countries](https://github.com/yashwanthyerra/Leetcode-solutions/tree/master/0595-big-countries) |
 | [1068-product-sales-analysis-i](https://github.com/yashwanthyerra/Leetcode-solutions/tree/master/1068-product-sales-analysis-i) |
 | [1148-article-views-i](https://github.com/yashwanthyerra/Leetcode-solutions/tree/main/1148-article-views-i/) | Easy |
+| [1378-replace-employee-id-with-the-unique-identifier](https://github.com/yashwanthyerra/Leetcode-solutions/tree/main/1378-replace-employee-id-with-the-unique-identifier/) | Easy |
 | [1683-invalid-tweets](https://github.com/yashwanthyerra/Leetcode-solutions/tree/main/1683-invalid-tweets/) | Easy |
 | [1757-recyclable-and-low-fat-products](https://github.com/yashwanthyerra/Leetcode-solutions/tree/master/1757-recyclable-and-low-fat-products) |
 | [1934-confirmation-rate](https://github.com/yashwanthyerra/Leetcode-solutions/tree/main/1934-confirmation-rate/) | Medium |
