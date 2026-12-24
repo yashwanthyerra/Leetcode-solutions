@@ -701,4 +701,5 @@ my Leetcode solutions in python
 | [1683-invalid-tweets](https://github.com/yashwanthyerra/Leetcode-solutions/tree/main/1683-invalid-tweets/) | Easy |
 | [1757-recyclable-and-low-fat-products](https://github.com/yashwanthyerra/Leetcode-solutions/tree/master/1757-recyclable-and-low-fat-products) |
 | [1934-confirmation-rate](https://github.com/yashwanthyerra/Leetcode-solutions/tree/main/1934-confirmation-rate/) | Medium |
+| [1978-employees-whose-manager-left-the-company](https://github.com/yashwanthyerra/Leetcode-solutions/tree/master/1978-employees-whose-manager-left-the-company) |
 <!---LeetCode Topics End-->
