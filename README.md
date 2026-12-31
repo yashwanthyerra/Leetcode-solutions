@@ -695,6 +695,7 @@ my Leetcode solutions in python
 | [0178-rank-scores](https://github.com/yashwanthyerra/Leetcode-solutions/tree/main/0178-rank-scores/) | Medium |
 | [0180-consecutive-numbers](https://github.com/yashwanthyerra/Leetcode-solutions/tree/main/0180-consecutive-numbers/) | Medium |
 | [0181-employees-earning-more-than-their-managers](https://github.com/yashwanthyerra/Leetcode-solutions/tree/main/0181-employees-earning-more-than-their-managers/) | Easy |
+| [0182-duplicate-emails](https://github.com/yashwanthyerra/Leetcode-solutions/tree/main/0182-duplicate-emails/) | Easy |
 | [0183-customers-who-never-order](https://github.com/yashwanthyerra/Leetcode-solutions/tree/main/0183-customers-who-never-order/) | Easy |
 | [0184-department-highest-salary](https://github.com/yashwanthyerra/Leetcode-solutions/tree/main/0184-department-highest-salary/) | Medium |
 | [0511-game-play-analysis-i](https://github.com/yashwanthyerra/Leetcode-solutions/tree/main/0511-game-play-analysis-i/) | Easy |
