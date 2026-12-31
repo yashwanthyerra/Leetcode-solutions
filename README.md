@@ -702,6 +702,7 @@ my Leetcode solutions in python
 | [0577-employee-bonus](https://github.com/yashwanthyerra/Leetcode-solutions/tree/main/0577-employee-bonus/) | Easy |
 | [0584-find-customer-referee](https://github.com/yashwanthyerra/Leetcode-solutions/tree/main/0584-find-customer-referee/) | Easy |
 | [0595-big-countries](https://github.com/yashwanthyerra/Leetcode-solutions/tree/master/0595-big-countries) |
+| [0602-friend-requests-ii-who-has-the-most-friends](https://github.com/yashwanthyerra/Leetcode-solutions/tree/main/0602-friend-requests-ii-who-has-the-most-friends/) | Medium |
 | [0620-not-boring-movies](https://github.com/yashwanthyerra/Leetcode-solutions/tree/master/0620-not-boring-movies) |
 | [0626-exchange-seats](https://github.com/yashwanthyerra/Leetcode-solutions/tree/main/0626-exchange-seats/) | Medium |
 | [1068-product-sales-analysis-i](https://github.com/yashwanthyerra/Leetcode-solutions/tree/master/1068-product-sales-analysis-i) |
