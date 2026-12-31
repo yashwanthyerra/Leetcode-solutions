@@ -698,6 +698,7 @@ my Leetcode solutions in python
 | [0184-department-highest-salary](https://github.com/yashwanthyerra/Leetcode-solutions/tree/main/0184-department-highest-salary/) | Medium |
 | [0511-game-play-analysis-i](https://github.com/yashwanthyerra/Leetcode-solutions/tree/main/0511-game-play-analysis-i/) | Easy |
 | [0550-game-play-analysis-iv](https://github.com/yashwanthyerra/Leetcode-solutions/tree/main/0550-game-play-analysis-iv/) | Medium |
+| [0570-managers-with-at-least-5-direct-reports](https://github.com/yashwanthyerra/Leetcode-solutions/tree/main/0570-managers-with-at-least-5-direct-reports/) | Medium |
 | [0577-employee-bonus](https://github.com/yashwanthyerra/Leetcode-solutions/tree/main/0577-employee-bonus/) | Easy |
 | [0584-find-customer-referee](https://github.com/yashwanthyerra/Leetcode-solutions/tree/main/0584-find-customer-referee/) | Easy |
 | [0595-big-countries](https://github.com/yashwanthyerra/Leetcode-solutions/tree/master/0595-big-countries) |
