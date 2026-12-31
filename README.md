@@ -705,6 +705,7 @@ my Leetcode solutions in python
 | [0602-friend-requests-ii-who-has-the-most-friends](https://github.com/yashwanthyerra/Leetcode-solutions/tree/main/0602-friend-requests-ii-who-has-the-most-friends/) | Medium |
 | [0620-not-boring-movies](https://github.com/yashwanthyerra/Leetcode-solutions/tree/master/0620-not-boring-movies) |
 | [0626-exchange-seats](https://github.com/yashwanthyerra/Leetcode-solutions/tree/main/0626-exchange-seats/) | Medium |
+| [1045-customers-who-bought-all-products](https://github.com/yashwanthyerra/Leetcode-solutions/tree/main/1045-customers-who-bought-all-products/) | Medium |
 | [1068-product-sales-analysis-i](https://github.com/yashwanthyerra/Leetcode-solutions/tree/master/1068-product-sales-analysis-i) |
 | [1148-article-views-i](https://github.com/yashwanthyerra/Leetcode-solutions/tree/main/1148-article-views-i/) | Easy |
 | [1280-students-and-examinations](https://github.com/yashwanthyerra/Leetcode-solutions/tree/main/1280-students-and-examinations/) | Easy |
