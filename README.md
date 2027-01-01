@@ -709,6 +709,7 @@ my Leetcode solutions in python
 | [0626-exchange-seats](https://github.com/yashwanthyerra/Leetcode-solutions/tree/main/0626-exchange-seats/) | Medium |
 | [1045-customers-who-bought-all-products](https://github.com/yashwanthyerra/Leetcode-solutions/tree/main/1045-customers-who-bought-all-products/) | Medium |
 | [1068-product-sales-analysis-i](https://github.com/yashwanthyerra/Leetcode-solutions/tree/master/1068-product-sales-analysis-i) |
+| [1070-product-sales-analysis-iii](https://github.com/yashwanthyerra/Leetcode-solutions/tree/main/1070-product-sales-analysis-iii/) | Medium |
 | [1148-article-views-i](https://github.com/yashwanthyerra/Leetcode-solutions/tree/main/1148-article-views-i/) | Easy |
 | [1280-students-and-examinations](https://github.com/yashwanthyerra/Leetcode-solutions/tree/main/1280-students-and-examinations/) | Easy |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/yashwanthyerra/Leetcode-solutions/tree/main/1378-replace-employee-id-with-the-unique-identifier/) | Easy |
